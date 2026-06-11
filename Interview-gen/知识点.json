@@ -1,0 +1,684 @@
+{
+  "meta": {
+    "target_role": [
+      "AI Agent 全栈工程师",
+      "AI Native 全栈工程师",
+      "AI 平台工程师"
+    ],
+    "strategy": "边学边面 / 高频ROI优先",
+    "priority_definition": {
+      "T0": "必须立刻准备，不会容易挂",
+      "T1": "高频重点，需要能深入回答",
+      "T2": "加分项，需要知道并能基础回答",
+      "T3": "低ROI，了解即可"
+    }
+  },
+  "Go语言": {
+    "priority": "T0",
+    "children": {
+      "核心语法": {
+        "priority": "T1",
+        "topics": [
+          "struct/interface/embed",
+          "slice/map/channel",
+          "defer/panic/recover",
+          "context",
+          "error设计",
+          "sync包",
+          "goroutine",
+          "channel/select",
+          "值接收者/指针接收者",
+          "泛型",
+          "反射",
+          "内存逃逸",
+          "GMP模型",
+          "GC基础"
+        ]
+      },
+      "高频手写题": {
+        "priority": "T1",
+        "topics": [
+          "LRU",
+          "worker pool",
+          "goroutine池",
+          "singleflight",
+          "retry/backoff",
+          "限流器",
+          "熔断器",
+          "布隆过滤器",
+          "一致性hash",
+          "延迟队列",
+          "并发安全map"
+        ]
+      },
+      "Go工程化": {
+        "priority": "T0",
+        "topics": [
+          "项目目录结构",
+          "protobuf/gRPC",
+          "OpenAPI/swagger",
+          "配置中心",
+          "日志规范",
+          "trace/metrics",
+          "中间件设计",
+          "SDK设计",
+          "灰度发布",
+          "monorepo",
+          "code review规范"
+        ]
+      },
+      "Go场景解决方案": {
+        "priority": "T0",
+        "topics": [
+          "高并发接口",
+          "缓存设计",
+          "缓存击穿/穿透/雪崩",
+          "热点缓存",
+          "幂等设计",
+          "分布式锁",
+          "异步任务",
+          "MQ可靠性",
+          "websocket",
+          "实时推送",
+          "文件上传下载",
+          "搜索系统",
+          "秒杀系统"
+        ]
+      },
+      "低ROI": {
+        "priority": "T3",
+        "topics": [
+          "runtime源码",
+          "unsafe深层实现",
+          "GC源码级细节",
+          "复杂算法"
+        ]
+      }
+    }
+  },
+  "后端架构": {
+    "priority": "T0",
+    "children": {
+      "后端基础": {
+        "priority": "T1",
+        "topics": [
+          "HTTP/TCP/UDP",
+          "HTTPS/TLS",
+          "RESTful",
+          "GraphQL",
+          "RPC/gRPC",
+          "JWT/OAuth",
+          "API Gateway",
+          "CORS",
+          "CDN"
+        ]
+      },
+      "高性能架构": {
+        "priority": "T0",
+        "topics": [
+          "缓存架构",
+          "异步化",
+          "多级缓存",
+          "降级",
+          "熔断",
+          "限流",
+          "负载均衡",
+          "池化技术",
+          "IO多路复用",
+          "最终一致性"
+        ]
+      },
+      "微服务": {
+        "priority": "T1",
+        "topics": [
+          "服务拆分",
+          "服务发现",
+          "服务治理",
+          "链路追踪",
+          "灰度发布",
+          "Saga/TCC",
+          "grpc streaming"
+        ]
+      },
+      "Redis": {
+        "priority": "T0",
+        "topics": [
+          "数据结构",
+          "持久化",
+          "主从复制",
+          "Cluster",
+          "pipeline",
+          "lua脚本",
+          "缓存穿透",
+          "缓存击穿",
+          "缓存雪崩",
+          "热key",
+          "大key",
+          "分布式锁",
+          "延迟双删",
+          "缓存一致性",
+          "zset场景"
+        ]
+      },
+      "MQ": {
+        "priority": "T0",
+        "topics": [
+          "Kafka",
+          "RocketMQ",
+          "RabbitMQ",
+          "重复消费",
+          "顺序消费",
+          "消息丢失",
+          "消息积压",
+          "死信队列",
+          "延迟队列",
+          "事务消息"
+        ]
+      },
+      "MySQL/PostgreSQL": {
+        "priority": "T1",
+        "topics": [
+          "索引",
+          "B+树",
+          "explain",
+          "慢查询",
+          "覆盖索引",
+          "回表",
+          "MVCC",
+          "事务",
+          "死锁",
+          "SQL优化",
+          "PostgreSQL JSONB",
+          "PostgreSQL 全文搜索"
+        ]
+      },
+      "云原生/K8s": {
+        "priority": "T2",
+        "topics": [
+          "Docker",
+          "Kubernetes",
+          "Helm",
+          "Ingress",
+          "HPA",
+          "GitOps",
+          "ArgoCD",
+          "Serverless"
+        ]
+      },
+      "搜索/存储": {
+        "priority": "T2",
+        "topics": [
+          "Elasticsearch",
+          "倒排索引",
+          "向量数据库",
+          "对象存储",
+          "ClickHouse"
+        ]
+      }
+    }
+  },
+  "前端": {
+    "priority": "T1",
+    "children": {
+      "JavaScript/TypeScript": {
+        "priority": "T1",
+        "topics": [
+          "event loop",
+          "promise",
+          "async/await",
+          "闭包",
+          "原型链",
+          "V8 GC",
+          "TS泛型"
+        ]
+      },
+      "React": {
+        "priority": "T0",
+        "topics": [
+          "hooks原理",
+          "fiber",
+          "diff算法",
+          "React18并发",
+          "状态管理",
+          "SSR/CSR",
+          "hydration",
+          "react-query",
+          "组件库设计",
+          "streaming UI",
+          "conversation UI",
+          "markdown rendering",
+          "tool call UI"
+        ]
+      },
+      "Next.js": {
+        "priority": "T1",
+        "topics": [
+          "App Router",
+          "SSR",
+          "streaming",
+          "Server Component",
+          "server action",
+          "edge runtime",
+          "SEO"
+        ]
+      },
+      "Vue": {
+        "priority": "T2",
+        "topics": [
+          "响应式原理",
+          "Composition API",
+          "Pinia",
+          "nextTick"
+        ]
+      },
+      "前端工程化": {
+        "priority": "T1",
+        "topics": [
+          "webpack/vite",
+          "monorepo",
+          "pnpm/turbo",
+          "eslint/prettier",
+          "微前端",
+          "模块联邦",
+          "BFF",
+          "SDK设计"
+        ]
+      },
+      "前端性能优化": {
+        "priority": "T1",
+        "topics": [
+          "首屏优化",
+          "懒加载",
+          "分包",
+          "tree shaking",
+          "长列表优化",
+          "虚拟滚动",
+          "performance分析"
+        ]
+      }
+    }
+  },
+  "AI Native Software Engineering": {
+    "priority": "T0",
+    "children": {
+      "AI编程工具": {
+        "priority": "T1",
+        "topics": [
+          "Cursor",
+          "Claude Code",
+          "GitHub Copilot",
+          "Continue.dev",
+          "Aider",
+          "Cline",
+          "Roo Code"
+        ]
+      },
+      "AI编程方法论": {
+        "priority": "T0",
+        "topics": [
+          "Spec Driven Development",
+          "Task Driven Development",
+          "Context Engineering",
+          "Repo Memory",
+          "Prompt Engineering",
+          "AI Pair Programming",
+          "Human-in-the-loop",
+          "Multi-Agent Development",
+          "AI Code Review"
+        ]
+      },
+      "上下文工程": {
+        "priority": "T0",
+        "topics": [
+          "长上下文管理",
+          "context compression",
+          "memory hierarchy",
+          "repo indexing",
+          "semantic retrieval",
+          "codebase RAG",
+          "session persistence"
+        ]
+      },
+      "AI代码质量治理": {
+        "priority": "T1",
+        "topics": [
+          "AI代码review",
+          "hallucination治理",
+          "AI guardrails",
+          "diff review",
+          "自动测试",
+          "AI代码回滚",
+          "prompt漂移治理"
+        ]
+      },
+      "AI Native架构": {
+        "priority": "T1",
+        "topics": [
+          "model routing",
+          "fallback routing",
+          "semantic cache",
+          "prompt cache",
+          "token budgeting",
+          "AI observability"
+        ]
+      },
+      "AI编程高频问题": {
+        "priority": "T1",
+        "topics": [
+          "AI生成代码不稳定",
+          "上下文污染",
+          "token超限",
+          "多文件依赖错乱",
+          "prompt失控"
+        ]
+      }
+    }
+  },
+  "AI Agent": {
+    "priority": "T0",
+    "children": {
+      "Agent基础": {
+        "priority": "T1",
+        "topics": [
+          "Workflow vs Agent",
+          "ReAct",
+          "Plan&Execute",
+          "Tool Calling",
+          "Memory",
+          "Reflection",
+          "Multi-Agent"
+        ]
+      },
+      "Agent编排": {
+        "priority": "T0",
+        "topics": [
+          "LangChain",
+          "LangGraph",
+          "Eino",
+          "OpenAI Agents SDK",
+          "DAG工作流",
+          "状态持久化",
+          "中断恢复"
+        ]
+      },
+      "Agent Runtime": {
+        "priority": "T0",
+        "topics": [
+          "tool routing",
+          "tool retry",
+          "tool timeout",
+          "fallback",
+          "session",
+          "memory lifecycle",
+          "state management",
+          "sandbox",
+          "docker sandbox",
+          "workspace隔离"
+        ]
+      },
+      "RAG": {
+        "priority": "T0",
+        "topics": [
+          "embedding",
+          "chunk策略",
+          "rerank",
+          "hybrid search",
+          "query rewrite",
+          "metadata filtering",
+          "长上下文RAG",
+          "hallucination治理",
+          "RAG评测"
+        ]
+      },
+      "MCP / Tool Ecosystem": {
+        "priority": "T2",
+        "topics": [
+          "MCP协议",
+          "tool schema",
+          "MCP server/client",
+          "tool discovery",
+          "resource",
+          "tool sandbox"
+        ]
+      },
+      "Agent评测与优化": {
+        "priority": "T1",
+        "topics": [
+          "latency",
+          "hallucination rate",
+          "tool success rate",
+          "benchmark",
+          "replay system",
+          "prompt A/B"
+        ]
+      },
+      "AI Agent项目实战": {
+        "priority": "T0",
+        "topics": [
+          "AI客服",
+          "AI工作流平台",
+          "AI搜索",
+          "AI浏览器Agent",
+          "AI办公助手",
+          "AI知识库"
+        ]
+      }
+    }
+  },
+  "系统设计": {
+    "priority": "T0",
+    "children": {
+      "AI Native System Design": {
+        "priority": "T0",
+        "topics": [
+          "AI客服架构",
+          "AI Agent平台",
+          "AI工作流平台",
+          "RAG系统",
+          "AI memory system",
+          "semantic cache",
+          "model fallback",
+          "streaming architecture"
+        ]
+      },
+      "高并发系统": {
+        "priority": "T1",
+        "topics": [
+          "IM系统",
+          "Feed流",
+          "评论系统",
+          "搜索系统",
+          "推荐系统"
+        ]
+      },
+      "分布式系统": {
+        "priority": "T2",
+        "topics": [
+          "CAP",
+          "Paxos/Raft",
+          "分布式锁",
+          "分布式事务",
+          "Leader选举"
+        ]
+      },
+      "AI系统稳定性": {
+        "priority": "T1",
+        "topics": [
+          "hallucination",
+          "prompt injection",
+          "tool dead loop",
+          "agent runaway",
+          "context pollution",
+          "unsafe tool execution"
+        ]
+      },
+      "可观测性": {
+        "priority": "T1",
+        "topics": [
+          "logging",
+          "tracing",
+          "metrics",
+          "OpenTelemetry",
+          "Prometheus",
+          "Grafana",
+          "Jaeger"
+        ]
+      }
+    }
+  },
+  "AI Infra / LLM Infra": {
+    "priority": "T3",
+    "children": {
+      "推理层": {
+        "priority": "T3",
+        "topics": [
+          "vLLM",
+          "SGLang",
+          "continuous batching",
+          "kv cache",
+          "quantization"
+        ]
+      },
+      "AI Gateway": {
+        "priority": "T2",
+        "topics": [
+          "model routing",
+          "fallback",
+          "provider abstraction",
+          "token limit"
+        ]
+      },
+      "AI Observability": {
+        "priority": "T2",
+        "topics": [
+          "prompt tracing",
+          "token metrics",
+          "hallucination tracing",
+          "Langfuse",
+          "Helicone"
+        ]
+      }
+    }
+  },
+  "DevOps / 运维": {
+    "priority": "T2",
+    "children": {
+      "CI/CD": {
+        "priority": "T2",
+        "topics": [
+          "GitHub Actions",
+          "Jenkins",
+          "自动发布",
+          "灰度发布",
+          "回滚机制"
+        ]
+      },
+      "Linux": {
+        "priority": "T1",
+        "topics": [
+          "shell脚本",
+          "进程管理",
+          "网络命令",
+          "tcpdump",
+          "strace",
+          "性能分析"
+        ]
+      },
+      "安全": {
+        "priority": "T1",
+        "topics": [
+          "XSS",
+          "CSRF",
+          "SQL注入",
+          "SSRF",
+          "RBAC",
+          "JWT安全",
+          "prompt injection"
+        ]
+      }
+    }
+  },
+  "Product Engineering": {
+    "priority": "T1",
+    "children": {
+      "产品工程能力": {
+        "priority": "T1",
+        "topics": [
+          "产品抽象能力",
+          "MVP设计",
+          "用户场景分析",
+          "AI产品体验",
+          "conversation UX",
+          "prompt UX",
+          "Human-in-the-loop UX"
+        ]
+      },
+      "AI产品指标": {
+        "priority": "T2",
+        "topics": [
+          "retention",
+          "activation",
+          "task completion",
+          "agent success rate",
+          "hallucination rate",
+          "token cost"
+        ]
+      }
+    }
+  },
+  "通用面试题": {
+    "priority": "T0",
+    "children": {
+      "项目深挖": {
+        "priority": "T0",
+        "topics": [
+          "最复杂项目",
+          "AI客服架构",
+          "Agent平台设计",
+          "性能优化案例",
+          "稳定性治理",
+          "技术选型",
+          "如何推动项目落地"
+        ]
+      },
+      "协作沟通": {
+        "priority": "T1",
+        "topics": [
+          "与产品argue案例",
+          "跨团队推进",
+          "冲突处理",
+          "资源争取",
+          "管理预期"
+        ]
+      },
+      "AI时代工程师能力": {
+        "priority": "T0",
+        "topics": [
+          "如何与AI协作",
+          "如何review AI代码",
+          "如何拆任务给AI",
+          "AI coding workflow",
+          "AI delegation"
+        ]
+      },
+      "Owner意识": {
+        "priority": "T1",
+        "topics": [
+          "如何带项目",
+          "风险管理",
+          "技术债治理",
+          "如何提高团队效率"
+        ]
+      },
+      "个人成长": {
+        "priority": "T2",
+        "topics": [
+          "为什么转Go",
+          "为什么做AI Agent",
+          "最近学了什么",
+          "开源经历"
+        ]
+      }
+    }
+  }
+}
